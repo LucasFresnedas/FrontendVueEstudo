@@ -1,0 +1,11 @@
+/* Ajuste hover dos cards */
+.v-card.hoverable:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Centraliza o conteúdo do card */
+.v-card-title {
+    align-items: center;
+}
